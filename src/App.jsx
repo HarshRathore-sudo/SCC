@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Navbar from './components/Navbar';
 import Opening from './components/Opening';
 import Beginning from './components/Beginning';
@@ -82,7 +82,7 @@ function App() {
       <Repertoire />
       <Performances />
       <Legacy />
-      <Anniversary />
+      {/* <Anniversary /> */}
       <Press />
       <Engage />
       <Footer />
