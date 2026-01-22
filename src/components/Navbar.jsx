@@ -10,7 +10,7 @@ const navItems = [
     { id: 'repertoire', label: 'Repertoire' },
     { id: 'performances', label: 'Performances' },
     { id: 'legacy', label: 'Legacy' },
-    { id: 'anniversary', label: '25 Years' },
+    // { id: 'anniversary', label: '25 Years' },
     { id: 'press', label: 'Press' },
     { id: 'engage', label: 'Engage' },
 ];
